@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* box-sizing:  */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: black;
+    color: white;
+}
+
+/* Header */
+.header {
+    position: absolute;
+    width: 90%;
+    top: 0;
+    left: 0;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+.logo {
+    width: 150px;
+}
+
+.header-right {
+    display: flex;
+    gap: 15px;
+}
+
+select {
+    background: black;
+    color: white;
+    border: 1px solid white;
+    padding: 6px 10px;
+}
+
+.sign-in {
+    background: red;
+    border: none;
+    color: white;
+    padding: 7px 15px;
+    cursor: pointer;
+}
+
+/* imp Section */
+.imp {
+    height: 90vh;
+    background-image: url("https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+}
+
+/* Content */
+.content {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.content h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.content h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.content p {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+/* Email Box */
+.email-box {
+    display: flex;
+    width: 100%;
+    max-width: 600px;
+}
+
+.email-box input {
+    flex: 1;
+    padding: 15px;
+    font-size: 1rem;
+    border: none;
+}
+
+.email-box button {
+    background: red;
+    border: none;
+    color: white;
+    padding: 0 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
